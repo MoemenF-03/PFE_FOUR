@@ -1,0 +1,14 @@
+artifact_uri: file:c:/Users/moeme/Desktop/PFE/Four/ml_outputs/mlruns/290101654478643538/f82cee85402a4c43a45646273f552b84/artifacts
+end_time: 1777368036643
+entry_point_name: ''
+experiment_id: '290101654478643538'
+lifecycle_stage: active
+run_id: f82cee85402a4c43a45646273f552b84
+run_name: XGBoost_ONNX_final
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777368023644
+status: 3
+tags: []
+user_id: moeme

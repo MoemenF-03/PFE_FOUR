@@ -1,0 +1,10 @@
+artifact_location: file:c:/Users/moeme/Desktop/PFE/Four/ml_outputs/mlruns/290101654478643538/models/m-5f6bf3e3bb164792bb5694a21daaed09/artifacts
+creation_timestamp: 1776980020226
+experiment_id: '290101654478643538'
+last_updated_timestamp: 1776980030686
+model_id: m-5f6bf3e3bb164792bb5694a21daaed09
+model_type: null
+name: xgboost_model
+source_run_id: 5cdc9aa0c61b48cd9437e5b3a909722d
+status: 2
+status_message: null

@@ -1,0 +1,40 @@
+
+=============================================================================
+RAPPORT EDA — Maintenance Prédictive Four CMS — Sagemcom Tunisie
+=============================================================================
+
+DATASET BRUT
+  Fichier         : predictive_maintenance_dataset.csv
+  Période         : 2015-01-01 → 2015-11-02
+  Lignes totales  : 124,494
+  Colonnes        : 12
+  Appareils       : 1,169
+  Pannes          : 106 (taux = 0.0851 %)
+  Valeurs nulles  : 0
+
+OBSERVATIONS CLÉS
+  • Déséquilibre extrême : 1 panne pour ~1174 observations normales
+  • Chaque appareil ne subit qu'une seule panne sur la période (max = 1)
+  • metric7 == metric8 sur 100 % des lignes → metric8 supprimée (redondante)
+  • metric3 et metric6 : corrélation avec failure ≈ 0 → supprimées
+  • metric2, metric4, metric7 : signal fort (ratio moyen 26x, 32x, 115x
+    sur les jours de panne vs jours normaux)
+  • Signal détectable dès J-7 avant la panne (dégradation progressive)
+
+FEATURES FINALES (18 au total)
+  Brutes conservées : metric1, metric2, metric4, metric5, metric7, metric9
+  Rolling (3j mean) : metric2_roll3_mean, metric4_roll3_mean, metric7_roll3_mean
+  Rolling (7j mean) : metric2_roll7_mean, metric4_roll7_mean, metric7_roll7_mean
+  Rolling (7j max)  : metric2_roll7_max,  metric4_roll7_max,  metric7_roll7_max
+  Temporelles       : month, dayofweek
+  Machine           : device_age_days
+
+SPLIT TRAIN/TEST
+  Stratification sur 'failure' (ratio préservé dans chaque partition)
+  Train brut : 99,595 lignes (85 pannes)
+  Test       : 24,899 lignes (21 pannes)
+
+APRÈS SMOTE (train uniquement)
+  Train équilibré : 199,020 lignes (50 % / 50 %)
+  Méthode         : SMOTE k_neighbors=5, random_state=42
+=============================================================================

@@ -1,0 +1,8 @@
+artifact_location: file:c:/Users/moeme/Desktop/PFE/Four/ml_outputs/mlruns/290101654478643538
+creation_time: 1776980019865
+experiment_id: '290101654478643538'
+last_update_time: 1776980019865
+lifecycle_stage: active
+name: sagemcom_predictive_maintenance
+trace_location: null
+workspace: default

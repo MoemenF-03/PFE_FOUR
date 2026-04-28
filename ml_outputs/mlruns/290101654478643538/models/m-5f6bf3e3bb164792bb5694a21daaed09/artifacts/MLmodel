@@ -1,0 +1,22 @@
+artifact_path: file:c:/Users/moeme/Desktop/PFE/Four/ml_outputs/mlruns/290101654478643538/models/m-5f6bf3e3bb164792bb5694a21daaed09/artifacts
+flavors:
+  python_function:
+    data: model.ubj
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.14.0
+  xgboost:
+    code: null
+    data: model.ubj
+    model_class: xgboost.sklearn.XGBClassifier
+    model_format: ubj
+    xgb_version: 3.2.0
+mlflow_version: 3.11.1
+model_id: m-5f6bf3e3bb164792bb5694a21daaed09
+model_size_bytes: 869123
+model_uuid: m-5f6bf3e3bb164792bb5694a21daaed09
+prompts: null
+run_id: 5cdc9aa0c61b48cd9437e5b3a909722d
+utc_time_created: '2026-04-23 21:33:40.309480'
